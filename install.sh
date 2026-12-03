@@ -39,6 +39,10 @@ cp -f herdr-app/keys.json ~/.config/herdr-app/keys.json
 mkdir -p ~/.config/herdr-app/mods
 cp -Rf herdr-app/mods/. ~/.config/herdr-app/mods/
 
+# rex
+mkdir -p ~/.config/rex
+cp -f rex/init.lua ~/.config/rex/init.lua
+
 # claude
 mkdir -p ~/.claude
 cp -f claude/statusline-command.sh ~/.claude/statusline-command.sh
