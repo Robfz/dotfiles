@@ -11,5 +11,9 @@ rex.bind("cmd+k>.", "client.tab.rename")
 rex.bind("cmd+k>p", "session.switch")
 rex.bind("cmd+k>n", "session.new.on_host")
 
+rex.bind("cmd+b", "client.sidebar.toggle")
+
+rex.bind("cmd+p", "client.palette.toggle")
+
 -- iTerm2 (GlobalKeyMap): shift+enter sends a line feed
 rex.bind("shift+enter", "pane.send_key", { key = "ctrl+j" })
